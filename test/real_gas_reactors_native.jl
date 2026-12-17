@@ -1,5 +1,5 @@
 using Arrhenius, LinearAlgebra, YAML, Test
-for (name,file) in ((:RedlichKwongThermo,"RealGasThermo.jl"),(:RedlichKwongReactor,"RealGasReactors.jl"))
+for (name,file) in ((:RedlichKwongThermo,"Thermo/RealGasThermo.jl"),(:RedlichKwongReactor,"reactors/RealGasReactors.jl"))
     isdefined(Arrhenius,name) || Base.include(Arrhenius,joinpath(@__DIR__,"..","src",file))
 end
 
